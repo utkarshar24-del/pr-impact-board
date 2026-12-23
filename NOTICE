@@ -1,0 +1,8 @@
+PR Impact Board
+
+Includes work adapted from ai_pr_review_agent_team in awesome-llm-apps
+https://github.com/Shubhamsaboo/awesome-llm-apps (Apache License 2.0).
+
+Adapted: the urgent-label and title rules, the read-only GitHub lookup approach and the idea of a
+review board with lanes. Changed: no agents and no code execution; scoring by user impact and risk;
+new lane rules, prompt, server and page.
